@@ -2,7 +2,7 @@ lazy import argparse
 lazy from pathlib import Path
 lazy from obfuscator import obfuscate
 
-__version__ = "1.0"
+__version__ = "1.1.fish:3"
 
 def main():
     parser = argparse.ArgumentParser(description=":3fuscator")
