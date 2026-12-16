@@ -1,0 +1,4 @@
+*_obfuscated.lua
+*.py[cd]
+input.lua
+output.lua
